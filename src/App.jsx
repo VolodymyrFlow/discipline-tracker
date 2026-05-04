@@ -19,6 +19,8 @@ function App() {
     return savedCategoryFilter || "all";
   });
 
+  const [search, setSearch] = useState("");
+
   useEffect(() => {
     localStorage.setItem("tasks", JSON.stringify(tasks));
   }, [tasks]);
@@ -35,6 +37,12 @@ function App() {
     // status filter
     if (filter === "active" && task.done) return false;
     if (filter === "done" && !task.done) return false;
+    if (
+      search &&
+      !(task.text || "").toLowerCase().includes(search.toLowerCase())
+    ) {
+      return false;
+    }
 
     // category filter
     if (categoryFilter !== "all" && task.category !== categoryFilter)
@@ -187,10 +195,21 @@ function App() {
           </button>
         </div>
 
+        <div className="search-box">
+          <input
+            className="search-input"
+            type="text"
+            placeholder="Search task..."
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+          />
+        </div>
+
         <DisciplineList
           tasks={filteredTasks}
           allTasks={tasks}
           setTasks={setTasks}
+          search={search}
         />
       </div>
     </div>

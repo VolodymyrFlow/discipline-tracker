@@ -1,11 +1,15 @@
 import { useState } from "react";
 
-function DisciplineList({ tasks, allTasks, setTasks }) {
+function DisciplineList({ tasks, allTasks, setTasks, search }) {
   const [editingId, setEditingId] = useState(null);
   const [editText, setEditText] = useState("");
 
   if (tasks.length === 0) {
     return <p className="empty-state">No tasks yet. Start your discipline.</p>;
+  }
+
+  if (tasks.length === 0 && search.trim() !== "") {
+    return <p className="empty-state">No tasks found for "{search}"</p>;
   }
 
   function saveEdit(taskId) {
