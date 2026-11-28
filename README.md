@@ -1,61 +1,39 @@
-# Discipline Tracker 🔥
+# Discipline Tracker
 
-Built as part of my journey to become a Frontend Developer.
+A browser-based task tracker built with React. Organize tasks by category, track completion, and keep tasks and filter preferences between visits.
 
-A simple and clean React app to track daily discipline, habits, and productivity.
+## Tech Stack
 
-## 🚀 Features
+React 19, JavaScript, Vite 8, CSS, localStorage.
 
-- Add, edit, and delete tasks
-- Mark tasks as completed
-- Clear all / clear completed tasks
-- Filter tasks (All / Active / Done)
-- Filter by category (Coding, Dance, Workout, Life)
-- Search tasks
-- Progress bar for completion tracking
-- Category statistics with emojis
-- Data persistence using localStorage
+## Features
 
-## 🛠 Tech Stack
+- Add, edit, delete, and complete tasks.
+- Categories for Coding, Dance, Workout, and Life.
+- Combined status and category filters with case-insensitive text search.
+- Completion counts, a progress bar, and task counts by category.
+- Clear all tasks or only completed tasks.
+- Persistent tasks and filter preferences in localStorage.
 
-- React
-- JavaScript
-- CSS
-- LocalStorage
+## Run Locally
 
-## 📁 Project Structure
+Use Node.js 22.12+ and npm. Run from the repository root:
 
-- src/App.jsx
-- src/App.css
-- src/components/DisciplineForm.jsx
-- src/components/DisciplineList.jsx
+```bash
+npm install
+npm run dev
+```
 
-## 🧠 What I learned
+Open the address printed by Vite. No API key or backend is required.
 
-- React state management with useState
-- Side effects with useEffect
-- Passing data with props
-- Working with arrays using map(), filter(), and reduce()
-- Controlled inputs
-- Conditional rendering
-- Dynamic className
-- Saving and loading data with localStorage
-- Building a full CRUD app
+## Checks
 
-## 📸 Preview
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-Screenshot will be added later.
+## Notes
 
-## 🌐 Live Demo
-
-Coming soon.
-
-## 📌 GitHub Repository
-
-Coming soon.
-
-## 🧠 Development Log
-
-You can see my full step-by-step learning process here:
-
-👉 [Open DEV_LOG](./DEV_LOG.md)
+Data is stored only in the current browser. There are no accounts, cloud backups, or cross-device synchronization.
